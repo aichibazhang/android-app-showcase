@@ -1,6 +1,6 @@
 # Android App 展示与更新说明
 
-这里汇总四款 Android App 的界面截图和更新方案：**艾薇小姐、51吃瓜、红果果短剧、爱一帆**。
+这里汇总四款 Android App 的功能实拍和更新方案：**艾薇小姐、51吃瓜、红果果短剧、爱一帆**。
 
 ## 价格
 
@@ -9,13 +9,17 @@
 | 单款 | ¥49 | 上述任意一款 App，含该款永久更新 |
 | 四款全包 | ¥79 | 上述四款 App，均含永久更新 |
 
-## 界面截图
+## 功能实拍
 
-| 51吃瓜 · 搜索 | 红果果短剧 · 播放 | 爱一帆 · 首页 |
-| :---: | :---: | :---: |
-| <img src="screenshots/51chigua.png" alt="51吃瓜搜索界面" width="240"> | <img src="screenshots/hongguoguo.png" alt="红果果短剧播放界面" width="240"> | <img src="screenshots/iyf.png" alt="爱一帆首页" width="240"> |
+### 爱一帆 · 离线视频
 
-艾薇小姐的界面截图待补充。
+从「我的 → 离线视频」进入「下载」页。列表展示已下载的条目和文件大小；点击「编辑」可切换到勾选管理界面。
+
+| 下载列表 | 下载管理 |
+| :---: | :---: |
+| <img src="screenshots/iyf-offline-downloads.png" alt="爱一帆下载页：已下载的剧集与文件大小" width="280"> | <img src="screenshots/iyf-download-management.png" alt="爱一帆下载管理：编辑时显示勾选框和删除操作" width="280"> |
+
+艾薇小姐、51吃瓜、红果果短剧的功能截图待补充。
 
 ## QQ 群
 
