@@ -6,8 +6,8 @@
 
 | 方案 | 价格 | 包含内容 |
 | --- | ---: | --- |
-| 单款 | ¥49 | 上述任意一款 App，含该款永久更新 |
-| 四款全包 | ¥79 | 上述四款 App，均含永久更新 |
+| 单款 | ¥79 | 上述任意一款 App，含该款永久更新 |
+| 四款全包 | ¥179 | 上述四款 App，均含永久更新 |
 
 ## 功能实拍
 
@@ -31,10 +31,14 @@
 | :---: | :---: |
 | <img src="screenshots/iyf-offline-downloads.png" alt="爱一帆下载页：已下载的剧集与文件大小" width="280"> | <img src="screenshots/iyf-download-management.png" alt="爱一帆下载管理：编辑时显示勾选框和删除操作" width="280"> |
 
-红果果短剧的功能截图待补充。
+### 红果果短剧 · 播放、选集与搜索
+
+<img src="screenshots/hongguoguo-playback-episodes-search.png" alt="红果果短剧的播放、剧集选择和短剧搜索页面" width="900">
 
 ## QQ 群
 
-群号或入群链接待补充。
+**video-fx · 群号 `1107448`**。用 QQ 扫码，或直接搜索群号加入。
+
+<img src="contact/qq-group-1107448.png" alt="QQ 群 video-fx（1107448）的入群二维码" width="300">
 
 本仓库仅用于展示界面和更新方案，不包含 APK 或应用源码。
